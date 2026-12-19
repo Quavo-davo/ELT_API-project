@@ -4,3 +4,4 @@ uv.lock
 .env
 .python-version
 test/__pycache__/
+src/__pycache__/
